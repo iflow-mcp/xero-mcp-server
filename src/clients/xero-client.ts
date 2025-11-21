@@ -16,10 +16,6 @@ const client_secret = process.env.XERO_CLIENT_SECRET;
 const bearer_token = process.env.XERO_CLIENT_BEARER_TOKEN;
 const grant_type = "client_credentials";
 
-if (!bearer_token && (!client_id || !client_secret)) {
-  throw Error("Environment Variables not set - please check your .env file");
-}
-
 abstract class MCPXeroClient extends XeroClient {
   public tenantId: string;
   private shortCode: string;

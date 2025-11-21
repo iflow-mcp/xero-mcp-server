@@ -1,5 +1,5 @@
 {
-  "name": "@xeroapi/xero-mcp-server",
+  "name": "@iflow-mcp/xero-mcp-server",
   "version": "0.0.12",
   "description": "MCP server implementation for Xero integration",
   "license": "MIT",
